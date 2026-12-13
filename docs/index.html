@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="it" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Riccardo Bibbò | Full-Stack Software Developer</title>
+  <meta name="description" content="Portfolio di Riccardo Bibbò, Full-Stack Software Developer: Java, Spring Boot, React, Laravel, PHP, JavaScript, MySQL, MongoDB e DevOps.">
+  <meta name="theme-color" content="#0a0c0f">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="author" content="Riccardo Bibbò">
+  <meta name="copyright" content="© Riccardo Bibbò. Tutti i diritti riservati.">
+  <meta name="robots" content="index, follow, noai, noimageai">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Riccardo Bibbò | Full-Stack Software Developer">
+  <meta property="og:description" content="Portfolio di Riccardo Bibbò: stack, percorso formativo e contatti.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preload" href="fonts/space-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <script src="js/theme-init.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Riccardo Bibbò",
+    "jobTitle": "Full-Stack Software Developer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Castelvetere in Val Fortore", "addressRegion": "BN", "addressCountry": "IT" },
+    "knowsAbout": ["Java", "Spring Boot", "React", "Next.js", "Laravel", "PHP", "JavaScript", "TypeScript", "MySQL", "MongoDB", "Docker", "Kubernetes"]
+  }
+  </script>
+</head>
+<body>
+  <canvas id="bg" aria-hidden="true"></canvas>
+  <a class="skip" href="#main" data-i18n="skip">Vai al contenuto</a>
+
+  <header class="top">
+    <a class="brand" href="#home" aria-label="Riccardo Bibbò"><span>RB</span><i>.</i></a>
+    <nav class="links" aria-label="Principale">
+      <a href="#stack" data-i18n="nav.stack">Stack</a>
+      <a href="#percorso" data-i18n="nav.percorso">Percorso</a>
+      <a href="#profilo" data-i18n="nav.profilo">Profilo</a>
+      <a href="#progetti" id="navProgetti" data-i18n="nav.progetti" hidden>Progetti</a>
+      <a href="#contatti" data-i18n="nav.contatti">Contatti</a>
+    </nav>
+    <div class="tools">
+      <button type="button" class="k" id="palBtn" data-i18n-aria="palette.open" aria-label="Apri la ricerca rapida"><span class="sr">⌘</span><kbd>Ctrl K</kbd><span class="menu-ico" aria-hidden="true">☰</span></button>
+      <button type="button" class="ico" id="langBtn" data-i18n-aria="ui.lang" aria-label="Switch to English"><span data-i18n="ui.langShort">EN</span></button>
+      <button type="button" class="ico" id="themeBtn" data-i18n-aria="ui.theme" aria-label="Cambia tema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.5 0-1-.1-1.4A6.5 6.5 0 0 1 13.4 3.1 9 9 0 0 0 12 3Z"/></svg></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript><p class="nojs">Riccardo Bibbò – Full-Stack Software Developer. Per vedere il portfolio e i contatti attiva JavaScript.</p></noscript>
+
+    <section id="home" class="hero">
+      <div class="hero-txt">
+        <div class="who">
+          <span class="avatar"><img src="assets/riccardo.jpg" alt="Riccardo Bibbò" width="200" height="290" draggable="false"></span>
+          <p class="kicker mono"><span class="dot" aria-hidden="true"></span><span data-i18n="hero.kicker">Portfolio</span> · ITS Digital Lazio 2025–2027</p>
+        </div>
+        <h1 aria-label="Riccardo Bibbò"><span id="nome" aria-hidden="true">Riccardo Bibbò</span></h1>
+        <p class="role mono" aria-hidden="true"><span class="prompt">&gt;</span> <span id="ruolo">Full-Stack Software Developer</span><span class="caret"></span></p>
+        <p class="lead" data-i18n="hero.lead">Sviluppo siti e applicazioni web dinamiche con HTML, CSS, JavaScript e Laravel, e sto costruendo competenze full-stack enterprise con Java, Spring Boot, React e DevOps. Mi muovo tra problem solving e creatività.</p>
+        <div class="cta">
+          <a class="btn primary" id="cvBtn" href="assets/CV_Riccardo_Bibbo.pdf" download><span data-i18n="hero.cv">Scarica il CV</span></a>
+          <a class="btn" href="#contatti" data-i18n="hero.contact">Parliamone</a>
+        </div>
+        <p class="where mono"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Zm0-9.2a2.8 2.8 0 1 1 0-5.6 2.8 2.8 0 0 1 0 5.6Z"/></svg><span id="luogo"></span></p>
+      </div>
+
+      <div class="term card" id="term">
+        <div class="term-bar"><i></i><i></i><i></i><span class="mono" data-i18n="term.title">terminale — scrivi un comando</span></div>
+        <div class="term-out mono" id="tOut" role="log" aria-live="polite" tabindex="0"></div>
+        <form class="term-in mono" id="tForm" autocomplete="off">
+          <label for="tIn" class="prompt">riccardo@portfolio:~$</label>
+          <input id="tIn" type="text" spellcheck="false" autocapitalize="off" autocorrect="off" data-i18n-ph="term.ph" placeholder="scrivi un comando…">
+        </form>
+        <div class="term-sugg" id="tSugg"></div>
+      </div>
+    </section>
+
+    <section class="stats" aria-label="Numeri">
+      <div class="stat"><b data-count="0" id="cAnni">0</b><span data-i18n="stat.anni">anni di formazione continua</span></div>
+      <div class="stat"><b data-count="0" id="cOre">0</b><span data-i18n="stat.ore">ore di corsi full-stack web</span></div>
+      <div class="stat"><b data-count="0" id="cModuli">0</b><span data-i18n="stat.moduli">moduli nel percorso ITS</span></div>
+      <div class="stat"><b data-count="0" id="cTech">0</b><span data-i18n="stat.tech">tecnologie nello stack</span></div>
+    </section>
+
+    <section id="stack" class="sec">
+      <p class="eyebrow mono">01</p>
+      <h2 data-i18n="stack.title">Stack tecnologico</h2>
+      <p class="sub" data-i18n="stack.sub"></p>
+      <div class="filters">
+        <div class="chips" id="fGroup" role="group" aria-label="Categoria"></div>
+        <div class="chips" id="fLevel" role="group" aria-label="Livello"></div>
+      </div>
+      <p class="count mono" id="fCount" aria-live="polite"></p>
+      <ul class="tags" id="tags"></ul>
+    </section>
+
+    <section id="percorso" class="sec">
+      <p class="eyebrow mono">02</p>
+      <h2 data-i18n="path.title">Percorso formativo</h2>
+      <div class="tl" id="tl"><div class="tl-fill" id="tlFill"></div></div>
+    </section>
+
+    <section id="profilo" class="sec">
+      <p class="eyebrow mono">03</p>
+      <h2 data-i18n="prof.title">Come lavoro</h2>
+      <div class="grid3">
+        <article class="card glow"><h3 data-i18n="soft1.t"></h3><p data-i18n="soft1.d"></p></article>
+        <article class="card glow"><h3 data-i18n="soft2.t"></h3><p data-i18n="soft2.d"></p></article>
+        <article class="card glow">
+          <h3 data-i18n="lang.title">Lingue</h3>
+          <p><strong data-i18n="lang.en">Inglese</strong> · <span data-i18n="lang.lvl">Livello B1</span></p>
+          <div class="dots" role="img" aria-label="3/5"><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="progetti" class="sec" hidden>
+      <p class="eyebrow mono">04</p>
+      <h2 data-i18n="proj.title">Progetti</h2>
+      <div class="grid3" id="projGrid"></div>
+    </section>
+
+    <section id="contatti" class="sec contact">
+      <p class="eyebrow mono" id="cNum">04</p>
+      <h2 data-i18n="contact.title">Costruiamo qualcosa insieme?</h2>
+      <p class="sub" data-i18n="contact.sub"></p>
+      <a class="mail" id="mailBig" href="#"></a>
+      <div class="cta">
+        <button class="btn primary" type="button" id="copyBtn"><span data-i18n="contact.copy">Copia email</span></button>
+        <a class="btn" id="telBtn" href="#"><span data-i18n="contact.call">Chiama</span></a>
+        <a class="btn" id="waBtn" href="#" target="_blank" rel="noopener"><span data-i18n="contact.wa">WhatsApp</span></a>
+        <a class="btn" id="ghBtn" href="#" target="_blank" rel="noopener" hidden>GitHub</a>
+        <a class="btn" id="liBtn" href="#" target="_blank" rel="noopener" hidden>LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p>© <span id="anno"></span> Riccardo Bibbò · <span data-i18n="foot.note">Tutti i diritti riservati. Nessun cookie, nessun tracciamento.</span></p>
+    <a href="#home" data-i18n="foot.top">Torna su ↑</a>
+  </footer>
+
+  <dialog id="pal" aria-label="Ricerca rapida">
+    <input id="palIn" type="text" role="combobox" aria-expanded="true" aria-controls="palList" autocomplete="off" spellcheck="false" data-i18n-ph="pal.ph" placeholder="Cerca una sezione o un comando…">
+    <ul id="palList" role="listbox"></ul>
+    <p class="pal-hint mono" data-i18n="pal.hint"></p>
+  </dialog>
+  <p id="toast" class="toast" role="status" aria-live="polite"></p>
+
+  <script src="js/data.js"></script>
+  <script src="js/bg.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

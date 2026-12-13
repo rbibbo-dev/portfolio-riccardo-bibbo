@@ -1,0 +1,11 @@
+Copyright (c) 2026 Riccardo Bibbò. Tutti i diritti riservati.
+All rights reserved.
+
+Il codice, i testi, le immagini, la fotografia, il CV e il design di questo sito sono
+proprietà di Riccardo Bibbò. Non è consentito copiare, riprodurre, modificare,
+ripubblicare o riutilizzare, in tutto o in parte, questi contenuti senza
+autorizzazione scritta dell'autore.
+
+The code, text, images, photograph, CV and design of this website are the property of
+Riccardo Bibbò. No part may be copied, reproduced, modified, republished or reused
+without the author's prior written permission.
