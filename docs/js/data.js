@@ -9,8 +9,8 @@ const SITE = {
   telefono: ["+39", "351", "550", "8567"].join(" "),
   whatsapp: ["39", "3515508567"].join(""),
   luogo: "Castelvetere in Val Fortore (BN)",
-  github: "",    // es. "https://github.com/tuo-utente"  (se vuoto il pulsante non compare)
-  linkedin: "",  // es. "https://www.linkedin.com/in/tuo-profilo"
+  github: "https://github.com/rbibbo-dev",    // es. "https://github.com/tuo-utente"
+  linkedin: "https://www.linkedin.com/in/riccardo-bibb%C3%B2-264ba925a/",  // es. "https://www.linkedin.com/in/tuo-profilo"
   cv: "assets/CV_Riccardo_Bibbo.pdf",
   inizioFormazione: 2023,
   oreCorsiWeb: 260   // 130h Frontend + 130h Backend (Musa Formazione)
